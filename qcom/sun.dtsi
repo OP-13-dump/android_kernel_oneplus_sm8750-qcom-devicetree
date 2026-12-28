@@ -912,6 +912,14 @@
 			clocks = <&aoss_qmp QDSS_CLK>;
 			clock-names = "qdss_clk";
 		};
+
+		scid_heuristics {
+			compatible = "qcom,scid-heuristics";
+			qcom,heuristics-scid = <0x20>;
+			qcom,freq-threshold-idx = <0xb 0xa>;
+			qcom,frequency-threshold-residency = <5000 5000>;
+			qcom,scid-heuristics-enabled;
+		};
 	};
 
 	gic-interrupt-router {
